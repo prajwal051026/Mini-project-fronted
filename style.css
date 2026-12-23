@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: Verdana, sans-serif; background: #e8eef7; color: #17233c; }
+main { max-width: 440px; margin: auto; padding: 24px; background: #fff; border-top: 8px solid #2446a8; }
+h1 { font-family: Georgia, serif; font-size: 1.6rem; margin-top: 0; }
+label { display: block; margin-bottom: 12px; }
+input { display: block; width: 100%; padding: 9px; margin-top: 4px; font: inherit; border: 1px solid #8b98b5; border-radius: 4px; }
+.row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #dbe1ee; padding-bottom: 8px; }
+.row input { width: 90px; margin: 0; }
+button { padding: 11px 18px; margin-right: 8px; font: inherit; cursor: pointer; border: 2px solid #2446a8; border-radius: 4px; background: #2446a8; color: #fff; }
+button[type="reset"] { background: #fff; color: #2446a8; }
+#result { margin-top: 20px; padding: 16px; border: 3px double; line-height: 1.8; }
+.pass { color: #176b3a; }
+.fail { color: #b3261e; }
